@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 const TMDB_BASE = "https://api.themoviedb.org/3";
-const TMDB_KEY = process.env.TMDB_API_KEY ?? "";
+const TMDB_KEY = process.env.TMDB_API_KEY ?? "e82d9bc7d75fda06a3f4fecf141ddd59";
 
 interface TmdbSeasonSummary {
   season_number: number;
